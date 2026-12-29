@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מלי שר ישראל</title>
+<meta name="claude:search" content="A one-page Hebrew website for an independent software developer: ABAP programming, apps and advanced systems. The first screen, in lilac and deep plum, shows a short ABAP program beside a phone; a button runs it and the phone fills with orders. Below are three services, one sentence each, screenshots of an appointment diary and two games, and a contact section. Also called a landing page or business card site.">
+<meta name="description" content="פיתוח ABAP, אפליקציות ומערכות מתקדמות.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&display=swap">
+<style>
+:root{--lilac:#d8cdec;--plum:#2c1a3f;--white:#fff;--coral:#f0644b;--soft:#6a5a7c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--white);color:var(--plum);font:400 17px/1.6 "IBM Plex Sans Hebrew",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+ul{list-style:none}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.08;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;font-weight:600;text-wrap:balance}
+h3{font-size:26px;line-height:1.25;font-weight:600}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding-inline:24px}
+.top{background:var(--lilac)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.name{font-size:19px;font-weight:600}
+header a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;padding-block:48px 72px}
+.hero p{font-size:20px;margin-block:18px 30px;max-width:32ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border:0;border-radius:6px;background:var(--plum);color:var(--white);font:500 17px/1 "IBM Plex Sans Hebrew",Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.run{background:var(--coral);color:var(--plum);min-height:44px;padding:0 20px;font-weight:600}
+/* התוכנית והטלפון */
+.demo{position:relative;padding-inline-end:0;padding-bottom:44px}
+.win{background:var(--plum);color:var(--white);border-radius:12px;padding:24px 28px 22px;margin-inline-start:96px}
+pre{margin:0 0 22px;direction:ltr;text-align:left;font:15px/1.8 "IBM Plex Mono",Consolas,monospace;white-space:pre-wrap}
+pre b{font-weight:400;color:#c9b4f0}pre i{font-style:normal;color:#ffb29f}
+.act{display:flex;justify-content:flex-end}
+.tel{position:absolute;inset-inline-start:0;bottom:0;width:206px;background:var(--white);border:7px solid var(--plum);border-radius:26px;padding:16px 14px;outline:4px solid var(--lilac);min-height:286px}
+.tel strong{display:block;font-size:17px;font-weight:600;margin-bottom:6px}
+.tel li{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-top:1px solid #e3dcec;font-size:14px}
+.tel li span:last-child{font-variant-numeric:tabular-nums}
+.tel small{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+@media(prefers-reduced-motion:no-preference){
+ .go li{animation:in .35s both ease-out}
+ .go li:nth-child(2){animation-delay:.14s}.go li:nth-child(3){animation-delay:.28s}.go li:nth-child(4){animation-delay:.42s}
+}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.do{padding-block:80px}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 40px;align-items:baseline;padding-block:32px;border-top:1px solid #cfc4de}
+.row:first-of-type{margin-top:36px}
+.row p{max-width:44ch;font-size:clamp(19px,2vw,23px);line-height:1.5}
+.work{padding-bottom:88px}
+.pics{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:28px 40px;margin-top:32px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:10px}
+.tall{grid-row:span 2;background:var(--lilac);border-radius:10px;padding:36px 36px 20px;display:flex;flex-direction:column;justify-content:center}
+.tall img{max-width:360px;margin-inline:auto;border:7px solid var(--plum);border-radius:26px}
+figcaption{margin-top:10px;font-size:16px}
+.tall figcaption{text-align:center}
+.talk{background:var(--plum);color:var(--white);padding-block:72px 28px}
+.talk .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.talk h2+p{margin-top:12px;font-size:19px}
+dl{margin:0;display:grid;gap:16px;font-size:19px}
+dl div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+dt{width:4.5em;font-weight:600;color:var(--lilac)}
+dd{margin:0}dd a{display:inline-flex;align-items:center;min-height:44px}
+footer{margin-top:64px;font-size:15px}
+@media(max-width:860px){
+ .hero,.row,.talk .two{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-block:20px 48px;gap:36px}
+ .do{padding-block:56px 32px}
+ .work{padding-bottom:56px}
+ .pics{grid-template-columns:minmax(0,1fr)}
+ .tall{grid-row:auto;padding:24px 24px 16px}
+ .tall img{max-width:270px}
+}
+@media(max-width:560px){
+ .win{margin:0;padding:20px 18px 84px}
+ pre{font-size:13px;margin-bottom:18px}
+ .demo{padding-bottom:0}
+ .tel{position:relative;margin:-64px 20px 0 0;width:220px;min-height:0}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+<header>
+  <span class="name">מלי שר ישראל</span>
+  <a href="#contact">יצירת קשר</a>
+</header>
+<section class="hero">
+  <div>
+    <h1>תוכנה שעושה את העבודה</h1>
+    <p>אני מתכנתת ב‑ABAP, ובונה אפליקציות ומערכות מתקדמות.</p>
+    <a class="btn" href="#contact">בואו נדבר</a>
+  </div>
+  <div class="demo">
+    <div class="win">
+<pre><b>REPORT</b> z_open_orders.
+
+<b>SELECT</b> customer, total
+  <b>FROM</b> zorders
+  <b>WHERE</b> status = <i>'OPEN'</i>
+  <b>INTO TABLE</b> @<b>DATA</b>(orders).
+
+cl_demo_output=>display( orders ).</pre>
+      <div class="act"><button class="btn run" id="run" type="button">להריץ את התוכנית</button></div>
+    </div>
+    <div class="tel">
+      <strong>הזמנות פתוחות</strong>
+      <ul id="list">
+        <li><span>מאפיית הגליל</span><span>1,240 ₪</span></li>
+        <li><span>דפוס השרון</span><span>860 ₪</span></li>
+        <li><span>גן הפקאן</span><span>2,115 ₪</span></li>
+        <li><span>סטודיו נמל</span><span>430 ₪</span></li>
+      </ul>
+      <small>נתונים לדוגמה</small>
+    </div>
+  </div>
+</section>
+</div></div>
+
+<main class="do in">
+  <h2>מה אני עושה</h2>
+  <section class="row">
+    <h3>ABAP</h3>
+    <p>תוכניות, דוחות והתאמות לארגונים שעובדים עם SAP.</p>
+  </section>
+  <section class="row">
+    <h3>אפליקציות</h3>
+    <p>אפליקציות ומשחקים, כמו יומן תורים והכנסות לסלון ציפורניים, תכנון טיול משפחתי ומשחק הרפתקאות.</p>
+  </section>
+  <section class="row">
+    <h3>מערכות מתקדמות</h3>
+    <p>מערכות לניהול העבודה בארגון, כמו מערכת שמרכזת בקשות, משימות ושעות של צוות IT.</p>
+  </section>
+</main>
+<section class="work in">
+  <h2>מהפרויקטים שלי</h2>
+  <div class="pics">
+    <figure class="tall"><img src="img/salon.png" width="430" height="826" alt="מסך יומן עם תורים לפי שעות באפליקציה לסלון ציפורניים"><figcaption>יומן תורים והכנסות לסלון ציפורניים, עם נתונים לדוגמה</figcaption></figure>
+    <figure><img src="img/neri.jpg" width="1280" height="720" alt="כפר צבעוני עם בתי פטריות ופנסים במשחק נרי: הדרך הביתה"><figcaption>נרי: הדרך הביתה, משחק הרפתקאות</figcaption></figure>
+    <figure><img src="img/detective.jpg" width="960" height="540" alt="מסך הפתיחה של המשחק לפני הקורבן הבא, עם דמות החוקרת"><figcaption>לפני הקורבן הבא, משחק חקירה בדיוני</figcaption></figure>
+  </div>
+</section>
+
+<section class="talk" id="contact"><div class="in">
+  <div class="two">
+    <div>
+      <h2>יש לכם רעיון, או מערכת שצריכה עזרה?</h2>
+      <p>ספרו לי בכמה מילים מה אתם צריכים.</p>
+    </div>
+    <dl>
+      <div><dt>אימייל</dt><dd><a href="mailto:mally.abap.dev@gmail.com" dir="ltr">mally.abap.dev@gmail.com</a></dd></div>
+      <div><dt>טלפון</dt><dd><a href="tel:+972532030488" dir="ltr">053-203-0488</a></dd></div>
+    </dl>
+  </div>
+  <footer>מלי שר ישראל, <span dir="ltr">Mally Sar Israel</span></footer>
+</div></section>
+
+<script>
+{
+  const list=document.getElementById('list');
+  document.getElementById('run').addEventListener('click',()=>{
+    list.classList.remove('go');void list.offsetWidth;list.classList.add('go');
+  });
+}
+</script>
+</body>
+</html>
